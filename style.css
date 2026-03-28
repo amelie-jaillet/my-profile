@@ -1,0 +1,69 @@
+body {
+  background-color: #f0e6f0;
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Container principal */
+.container {
+  max-width: 1000px;
+  margin: 50px auto; /* centré horizontalement */
+  display: flex;
+  flex-direction: column; /* chaque card en dessous de l'autre */
+  gap: 20px; /* espace entre les cards */
+}
+
+/* Chaque rubrique (card) */
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px; /* rectangle avec coins arrondis */
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Centrer le premier rectangle */
+.card-main {
+  display: flex;
+  flex-direction: column; /* mettre image et texte en colonne */
+  align-items: center;    /* centrer horizontalement */
+  text-align: center;     /* centrer le texte */
+}
+
+/* Style des titres */
+h1, h2 {
+  margin: 0 0 15px 0;
+}
+
+/* Image */
+img {
+  width: 200px;
+  border-radius: 0; /* rectangle */
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Paragraphes */
+p {
+  margin: 0 0 15px 0;
+}
+
+/* Liens */
+a {
+  color: #800080;
+  text-decoration: none;
+  font-weight: bold;
+}
+a:hover {
+  color: #ff69b4;
+}
+
+/* Liste réseaux sociaux */
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  margin-bottom: 5px;
+}
